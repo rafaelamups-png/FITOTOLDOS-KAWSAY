@@ -1,0 +1,361 @@
+
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>KAWSAY | Nuestro proyecto</title>
+
+    <style>
+
+        /* PALETA DE COLORES KAWSAY */
+
+        :root {
+            --bosque: #355E45;
+            --hoja: #527A59;
+            --salvia: #A9BE9D;
+            --musgo: #E8EFE3;
+            --crema: #F8F6EE;
+        }
+
+        /* CONFIGURACION GENERAL */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background-color: var(--crema);
+            color: var(--bosque);
+            line-height: 1.7;
+        }
+
+        /* ENCABEZADO */
+
+        header {
+            background-color: var(--musgo);
+            text-align: center;
+            padding: 35px 20px;
+            border-bottom: 3px solid var(--salvia);
+        }
+
+        .logo {
+            width: 100px;
+            height: 100px;
+            object-fit: contain;
+            border-radius: 50%;
+            margin-bottom: 10px;
+        }
+
+        header h1 {
+            color: var(--bosque);
+            font-size: 40px;
+            letter-spacing: 6px;
+        }
+
+        header p {
+            color: var(--hoja);
+            font-size: 13px;
+            letter-spacing: 3px;
+        }
+
+        /* NAVEGACION */
+
+        nav {
+            background-color: var(--bosque);
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: var(--crema);
+            text-decoration: none;
+            margin: 0 15px;
+            font-size: 14px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: var(--salvia);
+        }
+
+        /* CONTENIDO PRINCIPAL */
+
+        main {
+            max-width: 950px;
+            margin: 50px auto;
+            padding: 0 20px;
+        }
+
+        .seccion {
+            background-color: var(--musgo);
+            padding: 35px;
+            border-radius: 18px;
+            margin-bottom: 35px;
+            border-left: 6px solid var(--salvia);
+            box-shadow: 0 5px 15px rgba(53, 94, 69, 0.08);
+        }
+
+        .seccion h2 {
+            color: var(--bosque);
+            font-size: 27px;
+            margin-bottom: 18px;
+        }
+
+        .seccion p {
+            color: var(--hoja);
+            font-size: 16px;
+            text-align: justify;
+        }
+
+        /* DETALLES DECORATIVOS */
+
+        .detalle {
+            width: 55px;
+            height: 4px;
+            background-color: var(--salvia);
+            border-radius: 10px;
+            margin-bottom: 20px;
+        }
+
+        /* FORMULARIO */
+
+        .formulario {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+            margin-top: 20px;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 14px;
+            border: 1px solid var(--salvia);
+            border-radius: 10px;
+            background-color: var(--crema);
+            color: var(--bosque);
+            font-family: inherit;
+            font-size: 14px;
+            outline: none;
+        }
+
+        input:focus, textarea:focus {
+            border: 2px solid var(--hoja);
+        }
+
+        textarea {
+            min-height: 130px;
+            resize: vertical;
+        }
+
+        .boton {
+            background-color: var(--hoja);
+            color: var(--crema);
+            border: none;
+            padding: 14px;
+            border-radius: 10px;
+            font-size: 15px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .boton:hover {
+            background-color: var(--bosque);
+        }
+
+        /* BOTON PARA REGRESAR */
+
+        .volver {
+            display: inline-block;
+            color: var(--hoja);
+            text-decoration: none;
+            margin: 10px 0 35px;
+            font-weight: bold;
+        }
+
+        .volver:hover {
+            color: var(--bosque);
+        }
+
+        /* PIE DE PAGINA */
+
+        footer {
+            background-color: var(--bosque);
+            color: var(--crema);
+            text-align: center;
+            padding: 25px;
+            font-size: 13px;
+        }
+
+        /* ADAPTACION A CELULARES */
+
+        @media (max-width: 600px) {
+
+            header h1 {
+                font-size: 32px;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 5px 8px;
+            }
+
+            .seccion {
+                padding: 23px;
+            }
+
+            .seccion h2 {
+                font-size: 23px;
+            }
+
+            main {
+                margin: 30px auto;
+            }
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- ENCABEZADO -->
+
+    <header>
+
+        <img src="WhatsApp Image 2026-12-01 at 9.05.53 PM.jpeg" alt="Logotipo de KAWSAY" class="logo">
+
+        <h1>KAWSAY</h1>
+
+        <p>VIDA · NATURALEZA · CULTIVO</p>
+
+    </header>
+
+
+    <!-- MENU DE NAVEGACION -->
+
+    <nav>
+
+        <a href="#proposito">Nuestro propósito</a>
+
+        <a href="#funcionamiento">Funcionamiento</a>
+
+        <a href="#contacto">Contáctanos</a>
+
+    </nav>
+
+
+    <!-- CONTENIDO -->
+
+    <main>
+
+        <!-- NUESTRO PROPOSITO -->
+
+        <section class="seccion" id="proposito">
+
+            <h2>Nuestro propósito</h2>
+
+            <div class="detalle"></div>
+
+            <p>
+                KAWSAY busca promover el conocimiento y uso
+                de los fitotoldos como una alternativa para
+                proteger los cultivos y mejorar las condiciones
+                de producción agrícola.
+
+                Nuestro propósito es dar a conocer sus beneficios
+                y fomentar alternativas que contribuyan al
+                desarrollo de una agricultura sostenible.
+            </p>
+
+        </section>
+
+
+        <!-- FUNCIONAMIENTO -->
+
+        <section class="seccion" id="funcionamiento">
+
+            <h2>Funcionamiento</h2>
+
+            <div class="detalle"></div>
+
+            <p>
+                Los fitotoldos son estructuras cubiertas con
+                materiales transparentes que permiten el paso
+                de la luz solar y ayudan a proteger los cultivos
+                de las condiciones climáticas externas.
+
+                De esta manera, permiten mantener condiciones
+                ambientales más favorables para el crecimiento
+                y desarrollo de las plantas.
+            </p>
+
+        </section>
+
+
+        <!-- CONTACTANOS -->
+
+        <section class="seccion" id="contacto">
+
+            <h2>Contáctanos</h2>
+
+            <div class="detalle"></div>
+
+            <p>
+                ¿Tienes alguna consulta o deseas conocer más
+                sobre nuestro proyecto? Puedes escribirnos
+                mediante el siguiente formulario.
+            </p>
+
+            <form class="formulario">
+
+                <input
+                    type="text"
+                    placeholder="Tu nombre"
+                    required
+                >
+
+                <input
+                    type="email"
+                    placeholder="Tu correo electrónico"
+                    required
+                >
+
+                <textarea
+                    placeholder="Escribe tu mensaje..."
+                    required
+                ></textarea>
+
+                <button type="submit" class="boton">
+                    Enviar mensaje
+                </button>
+
+            </form>
+
+        </section>
+
+
+        <a href="index.html" class="volver">
+            ← Volver al inicio
+        </a>
+
+    </main>
+
+
+    <!-- PIE DE PAGINA -->
+
+    <footer>
+
+        <p>© 2026 KAWSAY | Cultivando un futuro mejor</p>
+
+    </footer>
+
+</body>
+
+</html>
