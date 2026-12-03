@@ -1,0 +1,31 @@
+body, html{
+       font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+   height: 100%;
+   width: 100vw;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   background: url(WhatsApp\ Image\ 2026-12-01\ at\ 9.09.37\ PM\ \(1\).jpeg) center center;
+   background-size: cover;
+  }
+  .contenedor{
+text-align: center;
+padding: 20px;
+background-color: #F8F6EE;
+border-radius: 10px;
+box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  }
+
+  .boton-redirección{
+background-color: #527a59;
+color: white;
+padding: 10px 20px;
+display: inline-block;
+margin-top: 20px;
+border-radius: 5px;
+text-decoration: none;
+  }
+  .boton-redirección:hover{
+background-color: #a9be9d;
+    
+  }
